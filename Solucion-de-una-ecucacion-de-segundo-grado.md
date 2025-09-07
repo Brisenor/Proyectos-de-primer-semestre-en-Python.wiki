@@ -1,0 +1,10 @@
+import math
+print ('Solucion a una ecuacion de segundo grado')
+a= float(input("Ingrese el valor de a"))
+b= float(input('ingrese el valor de b'))
+c= float(input('ingrese el valor de c'))
+print ('se solucionara por formula general')
+x1 = (-b + ((pow(b, 2) - 4*a*c)**(1/2))) / (2*a)
+x2 = (-b - ((pow(b, 2) - 4*a*c)**(1/2))) / (2*a)
+print (x1)
+print (x2)
